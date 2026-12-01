@@ -33,8 +33,8 @@ Pull requests are opened with the GitHub CLI:
 gh pr create --base develop --fill
 ```
 
-CI (`.github/workflows/ci.yml`) runs on every pull request: lint once on
-Linux, tests on Linux, macOS and Windows with Python 3.11 and 3.15. It needs no
+CI (`.github/workflows/ci.yml`) runs on every pull request: lint on Linux and tests on
+Linux (Python 3.11 and 3.15), macOS (3.11) and Windows (3.15). It needs no
 secrets, so it runs unprivileged for fork pull requests.
 
 ## Commit messages
