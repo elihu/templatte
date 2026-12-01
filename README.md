@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square" alt="License: Apache-2.0"></a>
-  <img src="https://img.shields.io/badge/python-3.10%2B-green?style=flat-square" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/python-3.11%2B-green?style=flat-square" alt="Python 3.11+">
 </p>
 
 Every project ends up with a `config.toml`, a `.env`, a `settings.yaml` and a
@@ -35,7 +35,7 @@ uv tool install templatte
 pip install templatte
 ```
 
-Python 3.10 or newer. Works on Linux, macOS and Windows, and needs no GPG or
+Python 3.11 or newer. Works on Linux, macOS and Windows, and needs no GPG or
 other system binaries.
 
 ## The menu

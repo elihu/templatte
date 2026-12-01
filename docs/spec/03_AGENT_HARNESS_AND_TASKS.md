@@ -66,7 +66,7 @@ flowchart TD
   license = "Apache-2.0"
   license-files = ["LICENSE"]
   authors = [{ name = "elihu" }]
-  requires-python = ">=3.10"
+  requires-python = ">=3.11"
   dependencies = [
       "typer>=0.15.1",
       "rich>=13.7.1",
@@ -92,7 +92,7 @@ flowchart TD
 
   [tool.ruff]
   line-length = 100
-  target-version = "py310"
+  target-version = "py311"
 
   [tool.pytest.ini_options]
   testpaths = ["tests"]
@@ -285,7 +285,7 @@ flowchart TD
 
 #### `TASK-603`: Continuous Integration Workflow
 * **Target File:** `.github/workflows/ci.yml`
-* **Objective:** Run `uv sync`, `uv run ruff check .`, and `uv run pytest` (unit, integration, and e2e suites) on every pull request: one lint job (`ruff check`, `ruff format --check`) on Linux, and a test matrix of Linux, macOS, and Windows runners against the oldest and newest supported Python (`3.10`, `3.13`). Triggered on `pull_request` (never `pull_request_target`), with `permissions: contents: read` declared at the workflow level and every third-party action pinned to a full commit SHA, per `04_GIT_AND_WORKFLOW_SPEC.md` §8.3 — the workflow runs against pull requests from untrusted forks and needs no repository secrets to do its job.
+* **Objective:** Run `uv sync`, `uv run ruff check .`, and `uv run pytest` (unit, integration, and e2e suites) on every pull request: one lint job (`ruff check`, `ruff format --check`) on Linux, and tests on Linux (Python 3.11 and 3.15), macOS (3.11), and Windows (3.15). Triggered on `pull_request` (never `pull_request_target`), with `permissions: contents: read` declared at the workflow level and every third-party action pinned to a full commit SHA, per `04_GIT_AND_WORKFLOW_SPEC.md` §8.3 — the workflow runs against pull requests from untrusted forks and needs no repository secrets to do its job.
 * **Merge Gate:** All jobs green. Merge into `develop`.
 
 #### `TASK-604`: Community Health & Vulnerability Disclosure Files

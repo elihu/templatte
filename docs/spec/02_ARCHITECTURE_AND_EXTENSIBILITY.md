@@ -252,7 +252,7 @@ To prevent data corruption during crashes or aborted runs:
 Templatte 2.0 standardizes exclusively on **`uv`** as its fast, deterministic package manager, virtual environment manager, and project toolchain:
 * **Project Spec:** Standard Python PEP 621 in `pyproject.toml`.
 * **Build System Backend:** `hatchling`.
-* **Target Python Versions:** Python `>=3.10` up to `3.14+`.
+* **Target Python Versions:** Python `>=3.11`, tested through `3.15`.
 * **Dependency Matrix:**
   * `typer>=0.15.1`: Modern typed CLI with sub-command routing and shell completion.
   * `rich>=13.7.1`: Modern terminal output, tables, status spinners, and syntax highlighting.
