@@ -19,7 +19,7 @@ def is_within_workspace(target: Path | str, workspace: Path | str) -> bool:
     try:
         return target_path.is_relative_to(workspace_path)
     except AttributeError:
-        # Fallback for Python versions before is_relative_to (though >=3.10 is required)
+        # Fallback for Python versions before is_relative_to
         try:
             target_path.relative_to(workspace_path)
             return True
