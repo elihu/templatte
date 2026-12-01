@@ -60,4 +60,4 @@ def test_lint_and_test_jobs(workflow: dict[str, Any]) -> None:
     assert runs["test"] == ["uv sync --frozen", "uv run pytest"]
     matrix = jobs["test"]["strategy"]["matrix"]
     assert matrix["os"] == ["ubuntu-latest", "macos-latest", "windows-latest"]
-    assert matrix["python-version"] == ["3.10", "3.13"]
+    assert matrix["python-version"] == ["3.11", "3.15"]

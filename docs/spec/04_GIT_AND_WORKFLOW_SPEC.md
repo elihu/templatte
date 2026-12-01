@@ -225,7 +225,7 @@ This TASK -> commit traceability is what lets a reviewer (human or agent) recons
 The workflow:
 1. Triggers on pull requests only. Every change reaches `develop` and `main` through a pull request opened with the GitHub CLI (`gh pr create`), so a separate `push` trigger would only run the same commits twice.
 2. A single `lint` job on `ubuntu-latest`: `uv sync --frozen` (fails if `uv.lock` is out of date instead of silently re-resolving), `ruff check .` and `ruff format --check templatte tests`. Lint results do not depend on the OS, so running them once is enough.
-3. A `test` matrix across `ubuntu-latest`, `macos-latest` and `windows-latest` with the oldest and newest supported Python (`3.10` and `3.13`): `uv sync --frozen` then `uv run pytest`, the full unit, integration and e2e suite (`03_AGENT_HARNESS_AND_TASKS.md` TASK-603). The intermediate versions are covered by the two ends.
+3. A `test` matrix across `ubuntu-latest`, `macos-latest` and `windows-latest` with the oldest and newest supported Python (`3.11` and `3.15`): `uv sync --frozen` then `uv run pytest`, the full unit, integration and e2e suite (`03_AGENT_HARNESS_AND_TASKS.md` TASK-603). The intermediate versions are covered by the two ends.
 4. All jobs are required to pass before a pull request can merge into `develop`, and `develop` before it merges into `main`.
 
 ---

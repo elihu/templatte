@@ -34,7 +34,7 @@ gh pr create --base develop --fill
 ```
 
 CI (`.github/workflows/ci.yml`) runs on every pull request: lint once on
-Linux, tests on Linux, macOS and Windows with Python 3.10 and 3.13. It needs no
+Linux, tests on Linux, macOS and Windows with Python 3.11 and 3.15. It needs no
 secrets, so it runs unprivileged for fork pull requests.
 
 ## Commit messages
